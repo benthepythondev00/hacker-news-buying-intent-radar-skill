@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "hacker-news-buying-intent-radar": {
+      "type": "http",
+      "url": "https://benthepythondev--hacker-news-buying-intent-radar.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

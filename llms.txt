@@ -1,0 +1,26 @@
+# Hacker News Buying-Intent Lead Radar MCP and Agent Skill starter
+
+> Minimal remote MCP config, Agent Skill (SKILL.md) and zero-dependency Python example for the Hacker News Buying-Intent Lead Radar Apify Actor. One keyword call returns qualified leads with intentType, urgencyScore, painPoints and source URLs.
+
+- Actor page and checkout: https://apify.com/benthepythondev/hacker-news-buying-intent-radar
+- Server Actor MCP endpoint: https://benthepythondev--hacker-news-buying-intent-radar.apify.actor/mcp
+- MCP tool: scan_hacker_news_buying_intent
+- Apify-hosted MCP endpoint: https://mcp.apify.com/?tools=benthepythondev/hacker-news-buying-intent-radar
+- Apify MCP documentation: https://docs.apify.com/mcp
+- Apify Agent Skills: https://github.com/apify/agent-skills
+- Setup guide: https://listingrail.com/tools/hacker-news-buying-intent-radar/
+
+## Files
+
+- [README](https://raw.githubusercontent.com/benthepythondev00/hacker-news-buying-intent-radar-skill/main/README.md): setup, MCP config, inputs, pricing, limits and sample output.
+- [SKILL.md](https://raw.githubusercontent.com/benthepythondev00/hacker-news-buying-intent-radar-skill/main/skills/hacker-news-buying-intent-radar/SKILL.md): Agent Skill instructions for when to call the Actor.
+- [mcp.json](https://raw.githubusercontent.com/benthepythondev00/hacker-news-buying-intent-radar-skill/main/mcp.json): minimal remote MCP server block.
+- [scan_keyword.py](https://raw.githubusercontent.com/benthepythondev00/hacker-news-buying-intent-radar-skill/main/skills/hacker-news-buying-intent-radar/scripts/scan_keyword.py): Python 3.9+ CLI that runs one keyword and prints intentType, urgencyScore, painPoints and url, with --dry-run and a charge cap.
+- [sample-output.json](https://raw.githubusercontent.com/benthepythondev00/hacker-news-buying-intent-radar-skill/main/skills/hacker-news-buying-intent-radar/examples/sample-output.json): seven real lead summaries from public run DZC2HKfWklZOYz7ep (dataset dfGwcVzceUREe7v4x, 2026-12-12).
+
+## Key facts
+
+- Inputs: keywords, competitorNames, productDescription, sources, includeLobsters, maxAgeHours (1-168, default 24), minUrgencyScore (1-10, default 6), maxLeads (1-50, default 20), maxItemsPerSource (1-500, default 80).
+- Outputs: leads (intentType, urgencyScore, painPoints, budgetSignals, mentionedCompetitors, buyerProfile, authorBioUrl, publicBusinessDomain, url, title, author, text), sourceStatus rows and a summary.
+- Price on 2026-12-21: active record $0.00005 run start plus $0.0025 per result on Free; zero-noise schedule from 2026-12-22T04:40:24Z is $0.01 run start plus $0.006 per qualified lead. Server Actor MCP calls charge $0.006 per qualified lead returned and no run start. Noise, duplicates, status rows and errors cost $0.
+- No Hacker News login, proxy or source API key. Read-only, never posts or comments. Independent product, not affiliated with Hacker News, Y Combinator or Lobsters.

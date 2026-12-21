@@ -1,0 +1,62 @@
+[
+  {
+    "intentType": "tool_evaluation",
+    "urgencyScore": 6,
+    "painPoints": [
+      "Usage limits killing the team",
+      "Babysitting the model",
+      "Extremely restrictive limits after release"
+    ],
+    "url": "https://news.ycombinator.com/item?id=50862584"
+  },
+  {
+    "intentType": "tool_evaluation",
+    "urgencyScore": 6,
+    "painPoints": [],
+    "url": "https://news.ycombinator.com/item?id=50861235"
+  },
+  {
+    "intentType": "buying_recommendation",
+    "urgencyScore": 7,
+    "painPoints": [
+      "Complexity of Kubernetes"
+    ],
+    "url": "https://news.ycombinator.com/item?id=50860461"
+  },
+  {
+    "intentType": "switching_vendor",
+    "urgencyScore": 7,
+    "painPoints": [
+      "Poor security incident notification and handling by vendor",
+      "Exposed credentials"
+    ],
+    "url": "https://news.ycombinator.com/item?id=50860260"
+  },
+  {
+    "intentType": "switching_vendor",
+    "urgencyScore": 8,
+    "painPoints": [
+      "GitHub-hosted macOS arm64 runners failing to pick up jobs",
+      "Capacity constraints causing 46% of macOS CI jobs to be cancelled",
+      "Slowed down build verification process"
+    ],
+    "url": "https://news.ycombinator.com/item?id=50851154"
+  },
+  {
+    "intentType": "buying_recommendation",
+    "urgencyScore": 7,
+    "painPoints": [
+      "HCP/Terraform Cloud outage"
+    ],
+    "url": "https://news.ycombinator.com/item?id=50849832"
+  },
+  {
+    "intentType": "buying_recommendation",
+    "urgencyScore": 6,
+    "painPoints": [
+      "AI-driven encryption vulnerabilities concerns",
+      "Need for better safe CLI command alternative for database dump encryption"
+    ],
+    "url": "https://news.ycombinator.com/item?id=50849389"
+  }
+]
